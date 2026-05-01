@@ -8,10 +8,10 @@ pipeline {
     stages {
 
         stage('Clone Code') {
-            steps {
-                git 'https://github.com/Agochar25/cicd-project.git'
-            }
-        }
+    steps {
+        git branch: 'main', url: 'https://github.com/Agochar25/cicd-project.git'
+    }
+}
 
         stage('Build Docker Image') {
             steps {
